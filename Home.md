@@ -10,7 +10,7 @@ SentryUSB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam s
 - Modern web UI with dark glassmorphism design
 - 9-step Setup Wizard — configure everything from your browser
 - Multi-camera clip viewer with synchronized playback
-- Drive map with GPS-extracted route visualization
+- Drive Tracking with GPS-extracted route visualization
 - 4 archive methods: CIFS/SMB, rsync, rclone (cloud), NFS
 - 10 notification providers
 - Single-binary Go backend that cross-compiles for ARM
@@ -34,12 +34,12 @@ SentryUSB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam s
 | **Raspberry Pi 4B** | Recommended | Best performance, USB 3.0 |
 | **Raspberry Pi 5** | Recommended | Fastest, USB 3.0 |
 | **Raspberry Pi Zero 2 W** | Good | Budget option, adequate performance |
-| **Raspberry Pi Zero W** | Works | Slower, 32-bit only |
+| **Raspberry Pi Zero W** | Works | Slower, 32-bit only, may have issues |
 
 **Requirements:**
 - MicroSD card: 128 GB+ recommended (64 GB minimum)
 - USB data cable (not charge-only) to connect Pi to Tesla
-- WiFi network with internet access (for initial setup)
+- WiFi network with internet access (for initial setup and updating)
 
 ## Links
 
