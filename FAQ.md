@@ -30,7 +30,6 @@ No — a **fresh install is required**. There is no in-place upgrade path from T
 |-------|---------------|
 | **Pi 4B / Pi 5** | Best choice — fast, USB 3.0, reliable |
 | **Pi Zero 2 W** | Good budget option with adequate performance |
-| **Pi Zero W** | Works but slower; 32-bit only |
 
 ### How big should my SD card be?
 
@@ -45,7 +44,7 @@ Yes. Connect a USB SSD or NVMe drive (in a USB enclosure) to a Pi 4 or Pi 5. In 
 ### What USB cable do I need?
 
 - **Pi 4/5**: USB-A to USB-C cable
-- **Pi Zero**: USB-A to Micro-USB cable — must use the port labeled **USB** (not PWR)
+- **Pi Zero 2W**: USB-A to Micro-USB cable
 - **Important**: Use a **data** cable, not a charge-only cable. If your Tesla doesn't see the drive, try a different cable.
 
 ---
@@ -137,18 +136,9 @@ The log viewer supports live tailing with a "Follow" button for auto-scroll.
 ### My Tesla doesn't see the USB drive
 
 - Use a **data** cable (not charge-only)
-- Pi Zero: use the **USB** port, not **PWR**
 - Wait 2–3 minutes after plugging in
 - Check the Dashboard — "USB Drives" should show "Connected"
-
-### WiFi stopped working after setup
-
-Run the networking fix:
-```bash
-sudo -i
-/root/bin/setup-sentryusb fix_networking
-reboot
-```
+- Try a different USB Cable
 
 ### Where can I get help?
 
