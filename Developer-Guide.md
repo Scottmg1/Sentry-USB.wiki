@@ -36,7 +36,7 @@ SentryUSB/
 ├── tools/                # Utility scripts (resize, diagnostics)
 ├── pi-gen-sources/       # Pi image build configuration
 ├── .github/workflows/    # CI: build-image, release, shellcheck
-└── doc/                  # Documentation
+└── wiki/                 # Documentation (GitHub wiki)
 ```
 
 ## Prerequisites
