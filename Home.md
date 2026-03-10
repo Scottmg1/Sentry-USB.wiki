@@ -2,9 +2,9 @@
 
 Welcome to the SentryUSB wiki — your complete reference for setting up, configuring, and maintaining SentryUSB.
 
-## What is SentryUSB?
+## What is Sentry USB?
 
-SentryUSB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam system. It automatically archives recordings, serves a modern web UI, and can be fully configured through a browser — no SSH or config file editing required.
+Sentry USB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam system. It automatically archives recordings, serves a modern web UI, and can be fully configured through a browser — no SSH or config file editing required.
 
 **Key features:**
 - Modern web UI with dark glassmorphism design
