@@ -12,14 +12,13 @@ Get SentryUSB running on your Raspberry Pi in about 20 minutes.
 | **Computer** | With an SD card reader |
 | **WiFi** | Internet access for initial setup |
 
-## Quick Start (Pre-built Image)
+## Quick Start
 
-### 1. Flash the Image
+### 1. Flash Raspberry Pi OS
 
-1. Download the latest [SentryUSB image](https://github.com/Scottmg1/Sentry-USB/releases/latest)
-2. Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
-3. In Pi Imager:
-   - **Operating System** → scroll down → **Use custom** → select the `.img.gz` file
+1. Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+2. In Pi Imager:
+   - **Operating System** → **Raspberry Pi OS (other)** → **Raspberry Pi OS Lite (64-bit)**
    - **Storage** → select your SD card
    - Click the **⚙️ settings gear** and configure:
      - **Hostname**: `sentryusb`
@@ -37,7 +36,25 @@ Get SentryUSB running on your Raspberry Pi in about 20 minutes.
 3. Wait 2–3 minutes for WiFi to connect
 4. Verify: `ping sentryusb.local`
 
-### 3. Configure via Web UI
+### 3. Install SentryUSB
+
+SSH into the Pi and run the installer:
+
+```bash
+ssh pi@sentryusb.local
+sudo -i
+curl -fsSL https://usb.sentry-six.com | bash
+```
+
+If you are using an **external USB/NVMe data drive** (instead of storing data on the SD card), use this variant to skip root partition shrinking:
+
+```bash
+curl -fsSL https://usb.sentry-six.com | bash -s norootshrink
+```
+
+The installer takes about 2–5 minutes. It downloads the correct binary for your Pi, installs it as a systemd service, and sets up the boot-loop mechanism for setup.
+
+### 4. Configure via Web UI
 
 1. Open **http://sentryusb.local** in your browser
 2. Go to **Settings** → **Open Wizard**
@@ -46,22 +63,13 @@ Get SentryUSB running on your Raspberry Pi in about 20 minutes.
 4. Click **Apply & Run Setup**
 5. Wait 10–20 minutes — the Pi reboots several times (this is normal). Do not power off.
 
-### 4. Plug Into Your Tesla
+### 5. Plug Into Your Tesla
 
 1. Disconnect the Pi from its power supply
 2. Connect to your Tesla's USB port with a **data** cable
 3. Wait 1–2 minutes — the dashcam icon should appear on the Tesla screen
 
-## Alternative: Install on Existing Raspberry Pi OS
-
-If you already have Raspberry Pi OS Bookworm (64-bit Lite) installed:
-
-```bash
-sudo -i
-curl -fsSL https://usb.sentry-six.com | bash
-```
-
-Then open **http://sentryusb.local** and complete the Setup Wizard.
+> **Coming soon**: Pre-built SentryUSB images will be available in a future release for an even faster setup experience.
 
 ## Accessing the Web UI
 
@@ -71,10 +79,12 @@ Then open **http://sentryusb.local** and complete the Setup Wizard.
 | **On the road** | Connect to the WiFi AP you configured, then `http://192.168.66.1` |
 | **Via USB** | Plug Pi into your computer via USB, then `ssh pi@169.254.x.x` |
 
+## Updating SentryUSB
+
+Go to **Settings** → **Check for Updates** in the web UI, or update via SSH with `curl -fsSL https://usb.sentry-six.com | bash`. See the [FAQ](FAQ) for more details.
+
 ## Next Steps
 
-- [Setup Wizard Guide](Setup-Wizard-Guide) — detailed walkthrough of every wizard step
-- [Archive Methods](Archive-Methods) — choose how to back up your clips
+- [Setup Wizard Guide](SetupWizard) — detailed walkthrough of every wizard step
+- [Archive Methods](ArchiveMethods) — choose how to back up your clips
 - [Troubleshooting](Troubleshooting) — common issues and fixes
-
-For the full detailed guide, see [Raspberry Pi Setup Guide](https://github.com/Scottmg1/Sentry-USB/blob/main-dev/doc/RaspberryPiSetup.md).
