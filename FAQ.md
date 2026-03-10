@@ -2,13 +2,13 @@
 
 ## General
 
-### What is SentryUSB?
+### What is Sentry USB?
 
-SentryUSB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam system. It automatically archives recordings to a server or cloud storage, serves a modern web UI for configuration and clip viewing, and can be fully managed from your browser.
+Sentry USB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam system. It automatically archives recordings to a server or cloud storage, serves a modern web UI for configuration and clip viewing, and can be fully managed from your browser.
 
-### How is SentryUSB different from TeslaUSB?
+### How is Sentry USB different from TeslaUSB?
 
-SentryUSB is a modernized fork of [TeslaUSB](https://github.com/marcone/teslausb) with:
+Sentry USB is a modernized fork of [TeslaUSB](https://github.com/marcone/teslausb) with:
 - A brand-new **React web UI** with dark glassmorphism design
 - A **Go API server** (single binary) replacing nginx + CGI scripts
 - A **9-step Setup Wizard** — no SSH or config file editing required
@@ -16,7 +16,7 @@ SentryUSB is a modernized fork of [TeslaUSB](https://github.com/marcone/teslausb
 - **Drive Tracking** with GPS-extracted route visualization
 - Numerous bug fixes
 
-### Can I upgrade from TeslaUSB to SentryUSB?
+### Can I upgrade from TeslaUSB to Sentry USB?
 
 No — a **fresh install is required**. There is no in-place upgrade path from TeslaUSB. You'll need to re-flash your SD card and reconfigure your settings via the web UI Setup Wizard.
 
@@ -47,7 +47,7 @@ Yes. Connect a USB SSD or NVMe drive (in a USB enclosure) to a Pi 4 or Pi 5. The
 
 > **Warning**: The selected external drive will be completely erased during setup.
 
-When installing SentryUSB with an external drive, use the `norootshrink` variant: `curl -fsSL https://usb.sentry-six.com | bash -s norootshrink`
+When installing Sentry USB with an external drive, use the `norootshrink` variant: `curl -fsSL https://usb.sentry-six.com | bash -s norootshrink`
 
 ### What USB cable do I need?
 
