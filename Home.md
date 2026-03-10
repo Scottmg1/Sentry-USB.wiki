@@ -19,13 +19,13 @@ SentryUSB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam s
 
 | Topic | Description |
 |-------|-------------|
-| [Getting Started](Getting-Started) | Flash, boot, configure — up and running in 20 minutes |
-| [Setup Wizard Guide](Setup-Wizard-Guide) | Detailed walkthrough of all 9 wizard steps |
-| [Archive Methods](Archive-Methods) | CIFS/SMB, rsync, rclone, and NFS configuration |
+| [Getting Started](GettingStarted) | Install, boot, configure — up and running in 20 minutes |
+| [Setup Wizard Guide](SetupWizard) | Detailed walkthrough of all 9 wizard steps |
+| [Archive Methods](ArchiveMethods) | CIFS/SMB, rsync, rclone, and NFS configuration |
 | [Notifications](Notifications) | Configure push notifications (11 providers) |
 | [Troubleshooting](Troubleshooting) | Common issues and how to fix them |
 | [FAQ](FAQ) | Frequently asked questions |
-| [Developer Guide](Developer-Guide) | Build from source, project structure, contributing |
+| [Developer Guide](DeveloperGuide) | Build from source, project structure, contributing |
 
 ## Supported Hardware
 
