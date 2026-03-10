@@ -93,7 +93,7 @@ rclone mkdir "remotename:SentryArchive"
 
 ---
 
-## NFS (Network File System)
+## Network File System (NFS)
 
 Direct NFS mount. Common on Linux servers and many NAS devices (Synology, QNAP, etc.).
 
