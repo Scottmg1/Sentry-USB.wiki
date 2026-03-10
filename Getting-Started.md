@@ -1,6 +1,6 @@
 # Getting Started
 
-Get SentryUSB running on your Raspberry Pi in about 20 minutes.
+Get Sentry USB running on your Raspberry Pi in about 20 minutes.
 
 ## What You Need
 
@@ -8,7 +8,7 @@ Get SentryUSB running on your Raspberry Pi in about 20 minutes.
 |------|---------|
 | **Raspberry Pi** | Pi 4B, Pi 5, or Pi Zero 2 W |
 | **MicroSD card** | 128 GB+ recommended (64 GB minimum) |
-| **USB cable** | Pi 4/5: USB-A → USB-C · Pi Zero 2W: USB-A → Micro-USB |
+| **USB cable** | Pi 4/5: [USB-A → USB-C](https://www.amazon.com/dp/B08W2129Z8) · Pi Zero 2W: [USB-A → Micro-USB](https://www.amazon.com/Cable-Matters-Combo-Pack-Right-Inches/dp/B00S8GU03A) |
 | **Computer** | With an SD card reader |
 | **WiFi** | Internet access for initial setup |
 
@@ -18,7 +18,7 @@ Get SentryUSB running on your Raspberry Pi in about 20 minutes.
 
 1. Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 2. In Pi Imager:
-   - **Operating System** → **Raspberry Pi OS (other)** → **Raspberry Pi OS Lite (64-bit)**
+   - **Operating System** → **Raspberry Pi OS (other)** → **Raspberry Pi OS Lite Trixie (64-bit)**
    - **Storage** → select your SD card
    - Click the **⚙️ settings gear** and configure:
      - **Hostname**: `sentryusb`
@@ -36,7 +36,7 @@ Get SentryUSB running on your Raspberry Pi in about 20 minutes.
 3. Wait 2–3 minutes for WiFi to connect
 4. Verify: `ping sentryusb.local`
 
-### 3. Install SentryUSB
+### 3. Install Sentry USB
 
 SSH into the Pi and run the installer:
 
@@ -69,7 +69,7 @@ The installer takes about 2–5 minutes. It downloads the correct binary for you
 2. Connect to your Tesla's USB port with a **data** cable
 3. Wait 1–2 minutes — the dashcam icon should appear on the Tesla screen
 
-> **Coming soon**: Pre-built SentryUSB images will be available in a future release for an even faster setup experience.
+> **Coming soon**: Pre-built Sentry USB images will be available in a future release for an even faster setup experience.
 
 ## Accessing the Web UI
 
@@ -79,7 +79,7 @@ The installer takes about 2–5 minutes. It downloads the correct binary for you
 | **On the road** | Connect to the WiFi AP you configured, then `http://192.168.66.1` |
 | **Via USB** | Plug Pi into your computer via USB, then `ssh pi@169.254.x.x` |
 
-## Updating SentryUSB
+## Updating Sentry USB
 
 Go to **Settings** → **Check for Updates** in the web UI, or update via SSH with `curl -fsSL https://usb.sentry-six.com | bash`. See the [FAQ](FAQ) for more details.
 
