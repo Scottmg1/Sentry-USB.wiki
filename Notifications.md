@@ -1,6 +1,6 @@
 # Notifications
 
-SentryUSB can send push notifications when archiving completes, errors occur, or other important events happen. You can enable any combination of the 10 supported providers.
+SentryUSB can send push notifications when archiving completes, errors occur, or other important events happen. You can enable any combination of the 11 supported providers.
 
 ## Configuring Notifications
 
@@ -135,6 +135,20 @@ Generic HTTP webhook for Home Assistant, Node-RED, or any endpoint.
 |-------|---------------|
 | **Webhook URL** | Full URL to POST notifications to |
 
+### ntfy
+
+Free, open-source pub-sub notification service. Works with [ntfy.sh](https://ntfy.sh) (hosted) or a self-hosted instance. iOS/Android apps available.
+
+1. Subscribe to a topic at [ntfy.sh](https://ntfy.sh) (e.g., `https://ntfy.sh/your-unique-topic`)
+2. Or self-host ntfy and use your own server URL
+3. If your topic is access-controlled, generate an **Access Token** in ntfy's account settings
+
+| Field | What to Enter |
+|-------|---------------|
+| **URL & Topic** | Full URL including topic (e.g., `https://ntfy.sh/yourtopic`) |
+| **Access Token** | Optional auth token for protected topics |
+| **Priority** | Message priority 1–5 (default: `3`) |
+
 ---
 
 ## Manual Configuration
@@ -149,4 +163,4 @@ export PUSHOVER_APP_KEY=your_app_key
 
 Then run `/root/bin/setup-sentryusb` to apply.
 
-See the full [notification configuration reference](https://github.com/Scottmg1/Sentry-USB/blob/main-dev/doc/ConfigureNotificationsForArchive.md) for all config variables.
+See the [sample config file](https://github.com/Scottmg1/Sentry-USB/blob/main-dev/pi-gen-sources/00-sentryusb-tweaks/files/sentryusb.conf.sample) for all available config variables.
