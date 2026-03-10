@@ -34,18 +34,6 @@ The simplest archive method. Works with Windows shares, macOS Sharing, Samba on 
 | **Domain** | Optional — only needed for domain-joined Windows environments |
 | **CIFS Version** | Optional — defaults to `3.0`. Use `2.0` or `1.0` for older servers. |
 
-### Manual Configuration (SSH)
-
-```bash
-export ARCHIVE_SYSTEM="cifs"
-export ARCHIVE_SERVER="your-server"
-export SHARE_NAME="SentryArchive"
-export SHARE_USER="username"
-export SHARE_PASSWORD="password"
-```
-
-Then run `/root/bin/setup-sentryusb` to apply.
-
 ---
 
 ## rsync (SSH-based File Sync)
@@ -73,17 +61,6 @@ sudo -i
 ssh-keygen
 ssh-copy-id user@archiveserver
 ```
-
-### Manual Configuration (SSH)
-
-```bash
-export ARCHIVE_SYSTEM=rsync
-export RSYNC_USER=pi
-export RSYNC_SERVER=192.168.1.254
-export RSYNC_PATH=/mnt/storage/SentryArchive/
-```
-
-Then run `/root/bin/setup-sentryusb` to apply.
 
 ---
 
@@ -113,17 +90,6 @@ curl https://rclone.org/install.sh | sudo bash
 rclone config    # Use the same remote name you entered in the wizard
 rclone mkdir "remotename:SentryArchive"
 ```
-
-### Manual Configuration (SSH)
-
-```bash
-export ARCHIVE_SYSTEM=rclone
-export RCLONE_DRIVE="gdrive"
-export RCLONE_PATH="SentryArchive"
-export RCLONE_FLAGS=()
-```
-
-Then run `/root/bin/setup-sentryusb` to apply.
 
 ---
 
