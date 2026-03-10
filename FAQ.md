@@ -33,8 +33,9 @@ No — a **fresh install is required**. There is no in-place upgrade path from T
 
 ### How big should my SD card be?
 
-- **128 GB+ recommended** — gives plenty of room for dashcam, music, and snapshots
-- **64 GB minimum** — will work but limits dashcam storage
+- **Minimum:** 64 GB | **Recommended:** 128 GB or more
+  - Minimum will work, but limits dashcam storage
+  - Recommended gives plenty of room for dashcam, music, and snapshots
 - If using an external USB/NVMe drive, the SD card can be smaller (16 GB+) since it's only used for boot
 
 ### Can I use an external SSD instead of the SD card?
@@ -90,12 +91,12 @@ Yes. On the wizard's **Welcome** step, you can drag and drop a `.conf` file. The
 
 ## Day-to-Day Usage
 
-### How do I update SentryUSB?
+### How do I update Sentry USB?
 
 **From the web UI** (recommended):
 1. Go to **Settings**
 2. Click **Check for Updates**
-3. SentryUSB downloads the latest release and restarts automatically
+3. Sentry USB downloads the latest release and restarts automatically
 
 **From SSH**:
 ```bash
@@ -150,7 +151,7 @@ See [Sentry Connect](SentryConnect) for full details.
 ### How do I get push notifications on my iPhone?
 
 1. Install [Sentry Connect](https://apps.apple.com/app/sentry-connect/id6759679030) from the App Store
-2. Open the SentryUSB web UI → **Settings** → **Mobile Notifications** → **Generate Pairing Code**
+2. Open the Sentry USB web UI → **Settings** → **Mobile Notifications** → **Generate Pairing Code**
 3. In Sentry Connect → **Settings** → **Pair for Notifications** → enter the 6-character code
 
 If your phone is on the same WiFi as the Pi, you can tap **Pair Automatically** instead.
@@ -165,7 +166,7 @@ Yes. When WiFi isn't available, the app connects over Bluetooth LE for access to
 
 ### Is there an Android app?
 
-Not currently. Sentry Connect is iOS-only. For Android, you can use any of the [11 notification providers](Notifications) (Pushover, Telegram, ntfy, etc.) and access the full web UI from your phone's browser.
+Not currently. Sentry Connect is iOS-only. For Android, you can use any of the [13 notification providers](Notifications) (Pushover, Telegram, ntfy, etc.) and access the full web UI from your phone's browser.
 
 ---
 
@@ -173,7 +174,7 @@ Not currently. Sentry Connect is iOS-only. For Android, you can use any of the [
 
 ### My Tesla doesn't see the USB drive
 
-- Use a **data** cable (not charge-only)
+- Ensure the cable supports **data** transfer (not charge-only)
 - Wait 2–3 minutes after plugging in
 - Check the Dashboard — "USB Drives" should show "Connected"
 - Try a different USB Cable
