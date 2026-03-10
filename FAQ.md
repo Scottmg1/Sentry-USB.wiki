@@ -39,7 +39,15 @@ No — a **fresh install is required**. There is no in-place upgrade path from T
 
 ### Can I use an external SSD instead of the SD card?
 
-Yes. Connect a USB SSD or NVMe drive (in a USB enclosure) to a Pi 4 or Pi 5. In the Setup Wizard → Storage step, select your external drive under "External Data Drive". The SD card is still required for boot, but all data storage moves to the external drive. See [Using an External Drive](https://github.com/Scottmg1/Sentry-USB/blob/main-dev/doc/Pi4ExternalDriveSetup.md).
+Yes. Connect a USB SSD or NVMe drive (in a USB enclosure) to a Pi 4 or Pi 5. The SD card is still required for boot, but all data storage moves to the external drive.
+
+**Setup Wizard**: In the Storage step, click **Refresh** to detect connected drives, then select your external drive under "External Data Drive".
+
+**Manual SSH**: Run `lsblk` to identify the drive (e.g., `/dev/sda` — use the disk path, not a partition), then add `export DATA_DRIVE=/dev/sda` to `/root/sentryusb.conf` and run `/root/bin/setup-sentryusb`.
+
+> **Warning**: The selected external drive will be completely erased during setup.
+
+When installing SentryUSB with an external drive, use the `norootshrink` variant: `curl -fsSL https://usb.sentry-six.com | bash -s norootshrink`
 
 ### What USB cable do I need?
 
