@@ -1,4 +1,4 @@
-# SentryUSB Wiki
+# Sentry USB Wiki
 
 Welcome to the SentryUSB wiki — your complete reference for setting up, configuring, and maintaining SentryUSB.
 
