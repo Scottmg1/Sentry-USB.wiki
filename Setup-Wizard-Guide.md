@@ -69,7 +69,7 @@ Choose how recorded clips are automatically backed up when the Pi connects to Wi
 | Method | Description |
 |--------|-------------|
 | **CIFS / SMB** | Windows/Mac file sharing. Fields: Archive Server, Share Name, Username, Password, Domain (optional), CIFS Version (optional). |
-| **rsync** | SSH-based file sync. Fields: Server, Username, Remote Path. Requires SSH key setup after wizard (see [Archive Methods](Archive-Methods)). |
+| **rsync** | SSH-based file sync. Fields: Server, Username, Remote Path. Requires SSH key setup after wizard (see [Archive Methods](ArchiveMethods)). |
 | **rclone** | Cloud storage (Google Drive, S3, Dropbox, etc.). Fields: Remote Name, Remote Path, Archive Server (for connectivity checks). Requires `rclone config` via SSH after wizard. |
 | **NFS** | Network File System. Fields: NFS Server, Export Path. |
 | **None** | No archiving — clips stay on the Pi's local storage only. |
@@ -116,6 +116,7 @@ Get push notifications when archiving completes or errors occur. Enable any comb
 | **Matrix** | Server URL, Username, Password, Room ID |
 | **AWS SNS** | Region, Access Key ID, Secret Key, Topic ARN |
 | **Webhook** | Webhook URL |
+| **ntfy** | URL & Topic, Access Token (optional), Priority |
 
 You can also set a **Notification Title** (defaults to "SentryUSB").
 
