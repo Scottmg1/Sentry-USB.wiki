@@ -95,7 +95,7 @@ rclone mkdir "remotename:SentryArchive"
 
 ## Network File System (NFS)
 
-Direct NFS mount. Common on Linux servers and many NAS devices (Synology, QNAP, etc.).
+Direct NFS mount. Common on Linux servers and many NAS devices (Synology, QNAP, Unifi, UGreen etc.).
 
 ### What You Need
 - An NFS server with an exported path
