@@ -12,7 +12,7 @@ Sentry USB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam 
 - Multi-camera clip viewer with synchronized playback
 - Drive Tracking with GPS-extracted route visualization
 - 4 archive methods: CIFS/SMB, rsync, rclone (cloud), NFS
-- 13 notification providers
+- 13+ notification providers
 - Single-binary Go backend that cross-compiles for ARM
 
 ## Quick Links
