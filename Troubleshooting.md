@@ -73,7 +73,7 @@ This updates fstab and networking paths so WiFi and Ethernet work even when the 
    ```
 2. **Check credentials**: Re-run the Setup Wizard and verify the archive settings
 3. **Check logs**: Go to **Logs** → "Archive Loop" in the web UI
-4. **rsync**: Make sure SSH keys are set up (`ssh-copy-id` — see [Archive Methods](Archive-Methods))
+4. **rsync**: Make sure SSH keys are set up (`ssh-copy-id` — see [Archive Methods](ArchiveMethods))
 5. **rclone**: Make sure `rclone config` was run and the remote name matches what's in the wizard
 
 ## Read-Only Filesystem Errors
