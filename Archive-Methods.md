@@ -1,6 +1,6 @@
 # Archive Methods
 
-Sentry USB can automatically back up your Tesla dashcam clips to a remote server or cloud storage whenever the Pi connects to WiFi. Choose the method that fits your setup.
+Sentry USB can automatically back up your Tesla dashcam clips to a Network Attached Storage (NAS) or Cloud Storage whenever the Pi connects to WiFi. Choose the method that best fits your setup.
 
 ## Overview
 
