@@ -32,7 +32,7 @@ Sentry USB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam 
 | Board | Status | Notes |
 |-------|--------|-------|
 | **Raspberry Pi Zero 2 W** | Good | Budget option, adequate performance |
-| **Raspberry Pi 3A+/3B+** | Good, Community Tested | Budget option, adequate performance, WiFi 5GHz |
+| **Raspberry Pi 3A+/3B+** | Good | Budget option, adequate performance, WiFi 5GHz |
 | **Raspberry Pi 4B** | Recommended | Best performance, USB 3.0 |
 | **Raspberry Pi 5** | Recommended | Fastest, USB 3.0 |
 | **Radxa Rock Pi 4C+** | Community Tested | USB 3.0 OTG Alternative |
