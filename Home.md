@@ -22,6 +22,7 @@ Sentry USB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam 
 | [Setup Wizard Guide](SetupWizard) | Detailed walkthrough of all 9 wizard steps |
 | [Archive Methods](ArchiveMethods) | CIFS/SMB, rsync, rclone, and NFS configuration |
 | [Notifications](Notifications) | Configure push notifications (13+ providers) |
+| [Privacy](Privacy) | What we send, when, and why — and how to opt out |
 | [Troubleshooting](Troubleshooting) | Common issues and how to fix them |
 | [Sentry Connect (iOS)](SentryConnect) | Companion iPhone app — push notifications, Live Activities, BLE |
 | [FAQ](FAQ) | Frequently asked questions |
@@ -31,10 +32,10 @@ Sentry USB turns a Raspberry Pi into a smart USB drive for your Tesla's dashcam 
 
 | Board | Status | Notes |
 |-------|--------|-------|
-| **Raspberry Pi Zero 2 W** | Good | Budget option, adequate performance |
-| **Raspberry Pi 3A+/3B+** | Good | Budget option, adequate performance, WiFi 5GHz |
 | **Raspberry Pi 4B** | Recommended | Best performance, USB 3.0 |
 | **Raspberry Pi 5** | Recommended | Fastest, USB 3.0 |
+| **Raspberry Pi 3 (A+/B/B+)** | Supported | 5 GHz WiFi, USB-A to USB-A cable required |
+| **Raspberry Pi Zero 2 W** | Good | Budget option, adequate performance |
 | **Radxa Rock Pi 4C+** | Community Tested | USB 3.0 OTG Alternative |
 | **Radxa Zero 3W** | Community Tested |
 
